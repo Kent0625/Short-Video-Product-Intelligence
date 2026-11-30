@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="780" height="320" preserveAspectRatio="xMinYMin meet" viewBox="0 0 780 320" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="780" height="320"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-320)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="780" height="320" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,96%); fill-rule: evenodd;"/>
+			<text x="28" y="282" style="font-family: Helvetica-Bold; font-size: 25px;fill: rgb(7%,17%,23%); stroke:none;" transform="translate(0,564) scale(1,-1)">Why weekly completion rose</text>
+			<text x="28" y="255" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,17%,23%); stroke:none;" transform="translate(0,510) scale(1,-1)">Standard candidate-pool exposures  |  April 25-May 1 vs. May 2-8, 2022</text>
+			<g transform="">
+				<g transform="">
+					<rect x="278.0" y="74.05555555555556" width="267.85230011616613" height="36.222222222222214" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(6%,47%,42%); fill-rule: evenodd;"/>
+					<rect x="217.75158429790457" y="128.38888888888889" width="60.24841570209543" height="36.22222222222223" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(68%,32%,18%); fill-rule: evenodd;"/>
+					<rect x="278.0" y="182.72222222222223" width="328.1007158182616" height="36.22222222222223" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(6%,47%,42%); fill-rule: evenodd;"/>
+					<g transform=""/>
+				</g>
+				<g transform="">
+					<g transform=""/>
+					<g transform=""/>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,177,92.166667)">
+							<text x="-79.05300000000001" y="-5.2" style="font-family: Times-Roman; font-size: 13px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-10) scale(1,-1)">Overall change</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,177,146.5)">
+							<text x="-81.952" y="-5.2" style="font-family: Times-Roman; font-size: 13px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-10) scale(1,-1)">Within surfaces</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,177,200.833333)">
+							<text x="-63.18000000000001" y="-5.2" style="font-family: Times-Roman; font-size: 13px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-10) scale(1,-1)">Surface mix</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<g transform="">
+						<path d="M 185,65 L 650,65 Z" style="stroke: rgb(45%,52%,54%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 185,65 L 185,60 Z" style="stroke: rgb(45%,52%,54%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 278,65 L 278,60 Z" style="stroke: rgb(45%,52%,54%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 371,65 L 371,60 Z" style="stroke: rgb(45%,52%,54%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 464,65 L 464,60 Z" style="stroke: rgb(45%,52%,54%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 557,65 L 557,60 Z" style="stroke: rgb(45%,52%,54%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 650,65 L 650,60 Z" style="stroke: rgb(45%,52%,54%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,185,60)">
+							<text x="-7.915" y="-10.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-20) scale(1,-1)">-0.1</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,278,60)">
+							<text x="-2.5" y="-10.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-20) scale(1,-1)">0</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,371,60)">
+							<text x="-6.25" y="-10.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-20) scale(1,-1)">0.1</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,464,60)">
+							<text x="-6.25" y="-10.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-20) scale(1,-1)">0.2</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,557,60)">
+							<text x="-6.25" y="-10.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-20) scale(1,-1)">0.3</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,650,60)">
+							<text x="-6.25" y="-10.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-20) scale(1,-1)">0.4</text>
+						</g>
+					</g>
+				</g>
+			</g>
+			<text x="664" y="87" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(7%,17%,23%); stroke:none;" transform="translate(0,174) scale(1,-1)">+0.288 pp</text>
+			<text x="664" y="141" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(7%,17%,23%); stroke:none;" transform="translate(0,282) scale(1,-1)">-0.065 pp</text>
+			<text x="664" y="195" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(7%,17%,23%); stroke:none;" transform="translate(0,390) scale(1,-1)">+0.353 pp</text>
+			<text x="28" y="20" style="font-family: Helvetica; font-size: 11px;fill: rgb(7%,17%,23%); stroke:none;" transform="translate(0,40) scale(1,-1)">Contribution in percentage points. Source: KuaiRand-Pure, valid playback on 15 feed surfaces.</text>
+		</g>
+	</g>
+</svg>

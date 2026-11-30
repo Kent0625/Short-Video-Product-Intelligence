@@ -1,0 +1,4 @@
+file_name,is_rand,rows,users,videos,first_day,last_day,missing_keys,missing_user_feature,missing_author,invalid_playback,zero_play,beyond_duration,long_view_disagreements,repeated_event_keys
+log_standard_4_08_to_4_21_pure.csv,0,1141112,26210,7538,2022-04-09,2022-04-21,0,0,0,24076,158458,173807,2688,16580
+log_standard_4_22_to_5_08_pure.csv,0,295497,25877,6618,2022-04-22,2022-05-08,0,0,0,4798,30509,40912,732,6893
+log_random_4_22_to_5_08_pure.csv,1,1186059,27285,7583,2022-04-22,2022-05-08,0,0,0,36920,7923,38132,1208,10
